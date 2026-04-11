@@ -3,6 +3,7 @@
   "short_name": "会計",
   "description": "エアコン清掃会計アプリ",
   "start_url": "/aircon-kaikei/",
+  "scope": "/aircon-kaikei/",
   "display": "standalone",
   "background_color": "#f0f9ff",
   "theme_color": "#0ea5e9",
