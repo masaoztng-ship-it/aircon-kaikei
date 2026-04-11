@@ -1,8 +1,9 @@
-const CACHE_NAME = 'aircon-note-v7';
+const CACHE_NAME = 'aircon-note-v8';
+const BASE = self.registration.scope;
 const STATIC_ASSETS = [
-  '/',
-  '/index.html',
-  '/manifest.json'
+  BASE,
+  BASE + 'index.html',
+  BASE + 'manifest.json'
 ];
 
 // インストール：静的アセットをキャッシュ
